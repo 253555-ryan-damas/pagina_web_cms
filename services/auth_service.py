@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from typing import Dict, Any
 
 CMS_ADMIN_USER = os.getenv("CMS_ADMIN_USER", "admin")
-CMS_ADMIN_PASSWORD = os.getenv("CMS_ADMIN_PASSWORD", "admin-2026")
+CMS_ADMIN_PASSWORD = os.getenv("CMS_ADMIN_PASSWORD", "ryan")
 CMS_SECRET_KEY = os.getenv(
     "CMS_SECRET_KEY", "dev-cms-hmac-secret-key-change-in-production-2026"
 )
